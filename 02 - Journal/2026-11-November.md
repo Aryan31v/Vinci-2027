@@ -14,9 +14,9 @@
 > [!abstract] Stream & Reflections
 > - `[07:00 AM]` **Woke Up:** Started the day.
 > - `[07:10 AM]` **Physical Discipline:** Completed morning exercise routine.
-> - `[01:00 PM]` **Sustenance & Duties:** Had lunch and handled household chores.
-> - `[04:00 PM]` **Deep Study:** Began studying *Principles of Social Psychology* (completed 1 core section/topic with deep focus for ~1 hour).
-> - `[08:00 PM]` **Execution:** Logging updates and wrapping up.
+> - `[08:00 PM]` **Sustenance & Duties:** Had lunch and handled household chores.
+> - `[11:00 PM]` **Deep Study:** Began studying *Principles of Social Psychology* (completed 1 core section/topic with deep focus for ~1 hour).
+> - `[12:29 PM]` **Execution:** Logging updates and wrapping up.
 
 ### 📋 Action Plan
 > [!todo] Priority Actions
