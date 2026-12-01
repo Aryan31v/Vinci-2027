@@ -1,0 +1,4 @@
+__pycache__
+*.pyc
+.session_state.json
+.DS_Store

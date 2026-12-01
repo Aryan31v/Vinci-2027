@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "0aec2c19b4b59e2b",
+        "id": "0cea25ffe03084e0",
         "type": "tabs",
         "children": [
           {
-            "id": "24aa65150754cc22",
+            "id": "1c181c78f07ddd82",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -170,13 +170,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "24aa65150754cc22",
+  "active": "1c181c78f07ddd82",
   "lastOpenFiles": [
-    "_mdbase/contracts/mdbase.app-settings/2.0.0.md",
+    "03 - For AI/Context/User_Profile.md",
+    "03 - For AI/Context/Writing_Style.md",
+    "03 - For AI/Agents/Agent_Roster.md",
     "02 - Journal/2026-11-November.md",
+    "_mdbase/contracts/mdbase.app-settings/2.0.0.md",
     "Untitled.md",
     "02 - Journal/Begin Socratic Graph Learning module.md",
-    "03 - For AI/Context/User_Profile.md",
     "Templates/Daily_Journal_Template.md",
     "TaskNotes/Views/tasks-default.base",
     "TaskNotes/Views/relationships.base",
