@@ -17,7 +17,7 @@
 > - `[09:00 AM]` **Family Arrival & Breakfast:** Grandpa, grandma, and father arrived with milk. Finally got my tea. Ate chapatis with tea.
 > - `[09:30 AM]` **Chores:** Spent some time cleaning up the kitchen.
 > - `[10:15 AM]` **YouTube & Agent:** Checked in to discuss the next video for my YouTube channel (YouTube clip radar & Smosh Cast VOD analysis).
-> - `[11:00 AM]` **Deep Study:** Dove into studying evolution and explored self-concern vs. other-concern.
+> - `[11:00 AM]` **Deep Study:** Studied *Evolutionary Adaptation and Human Characteristics* and *Self-concern and Other-concern*.
 > - `[11:41 AM]` **Current State:** Documenting thoughts and wrapping up the morning log.
 
 ### 📋 Action Plan
@@ -26,7 +26,7 @@
 > - [x] Have tea and breakfast with family (09:00 AM)
 > - [x] Clean the kitchen
 > - [x] Review YouTube clip radar and select next video
-> - [x] Study evolution and self-concern vs. other-concern
+> - [x] Study Evolutionary Adaptation, Human Characteristics, Self-concern, and Other-concern
 
 ### 💡 Daily Learnings & Insights
-- **Evolution & Psychology:** Explored evolutionary concepts and the behavioral dynamics of self-concern versus other-concern.
+- **Evolutionary Psychology & Behavior:** Studied *Evolutionary Adaptation and Human Characteristics*, analyzing how baseline traits evolved, alongside the behavioral mechanics of *Self-concern vs. Other-concern*.
